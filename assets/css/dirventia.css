@@ -1,0 +1,234 @@
+/* DIRVENTIA · Hoja de estilos web
+   Basada en el Manual de identidad corporativa v1.1 (noviembre 2026).
+   Colores, tipografías, escala de espaciado (múltiplos de 8), esquinas rectas
+   y componentes según los apartados 07, 08, 09, 11 y 12 del manual. */
+
+/* ---------- Tipografías (Google Fonts, licencia SIL OFL, alojadas en el propio servidor) ---------- */
+@font-face{font-family:"Sora";src:url("../fonts/Sora-Light.woff2") format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Sora";src:url("../fonts/Sora-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Sora";src:url("../fonts/Sora-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/Inter-Light.woff2") format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/Inter-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/Inter-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/Inter-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+
+/* ---------- Tokens ---------- */
+:root{
+  --petroleo:#003B49; --petroleo-profundo:#001E24; --petroleo-75:#406C76; --petroleo-50:#809DA4; --petroleo-25:#BFCED2; --petroleo-10:#E6EBED;
+  --naranja:#FF7F41; --naranja-profundo:#B84410; --naranja-50:#FFBFA0; --naranja-10:#FFF2EC;
+  --tinta:#2B2926; --gris-600:#5C5853; --gris-400:#8A8580; --gris-200:#D6D1CA; --perla:#E8E7E2; --cascara:#F4F3EF;
+  --f-titular:"Sora","Segoe UI",Arial,sans-serif;
+  --f-texto:"Inter","Segoe UI",Arial,sans-serif;
+  --max:1200px; --margen:64px; --medianil:24px;
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s6:48px; --s8:64px; --s12:96px;
+}
+@media (max-width:760px){:root{--margen:32px;--s12:64px}}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--cascara);color:var(--tinta);font-family:var(--f-texto);font-size:16px;line-height:26px;font-weight:400;font-feature-settings:"cv11" 1}
+img,svg{display:block;max-width:100%}
+a{color:var(--naranja-profundo);text-underline-offset:3px}
+a:hover{color:var(--petroleo)}
+:focus-visible{outline:2px solid var(--naranja-profundo);outline-offset:3px}
+p{margin:0 0 var(--s2)}
+strong{font-weight:600}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--petroleo);color:var(--cascara);padding:8px 16px;z-index:100}
+.skip:focus{left:8px}
+
+/* Jerarquía (manual, apartado 08). Titulares en minúsculas con mayúscula inicial; alineación a la izquierda. */
+h1,h2,h3{font-family:var(--f-titular);font-weight:600;color:var(--petroleo);margin:0 0 var(--s2);letter-spacing:-0.01em}
+.display{font-size:56px;line-height:64px}
+h1{font-size:40px;line-height:48px}
+h2{font-size:28px;line-height:36px}
+h3{font-size:20px;line-height:28px}
+@media (max-width:760px){.display{font-size:40px;line-height:48px}h1{font-size:32px;line-height:40px}h2{font-size:24px;line-height:32px}}
+.antetitulo{display:block;font-family:var(--f-texto);font-weight:600;font-size:12px;line-height:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--naranja-profundo);margin:0 0 var(--s2)}
+.entradilla{font-size:18px;line-height:28px;color:var(--tinta);max-width:640px}
+.nota{font-size:13px;line-height:20px;color:var(--gris-600)}
+.medida{max-width:720px}
+
+/* ---------- Retícula ---------- */
+.contenedor{max-width:calc(var(--max) + 2*var(--margen));padding:0 var(--margen);margin:0 auto}
+.seccion{padding:var(--s12) 0}
+.seccion--perla{background:var(--perla)}
+.seccion--petroleo{background:var(--petroleo);color:var(--cascara)}
+.seccion--profundo{background:var(--petroleo-profundo);color:var(--cascara)}
+.seccion--petroleo h1,.seccion--petroleo h2,.seccion--petroleo h3,.seccion--profundo h2,.seccion--profundo h3{color:var(--cascara)}
+.seccion--petroleo .antetitulo,.seccion--profundo .antetitulo{color:var(--naranja)}
+.seccion--petroleo .entradilla,.seccion--profundo .entradilla{color:var(--cascara)}
+.seccion--petroleo a:not(.boton),.seccion--profundo a:not(.boton){color:var(--naranja)}
+.seccion--petroleo a:not(.boton):hover{color:var(--cascara)}
+.rejilla{display:grid;gap:var(--s6) var(--medianil)}
+.rejilla--2{grid-template-columns:repeat(2,1fr)}
+.rejilla--3{grid-template-columns:repeat(3,1fr)}
+.rejilla--4{grid-template-columns:repeat(4,1fr)}
+.rejilla--5-7{grid-template-columns:5fr 7fr;align-items:start}
+@media (max-width:960px){.rejilla--4{grid-template-columns:repeat(2,1fr)}.rejilla--3{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.rejilla--2,.rejilla--3,.rejilla--4,.rejilla--5-7{grid-template-columns:1fr}}
+.cabecera-seccion{margin-bottom:var(--s6);max-width:720px}
+
+/* Separador: línea vertical/horizontal de 1 px (manual, apartado 09) */
+.separador{border:0;border-top:1px solid var(--gris-200);margin:var(--s6) 0}
+.con-separador{border-left:1px solid var(--petroleo);padding-left:var(--s3)}
+.seccion--petroleo .con-separador{border-left-color:var(--petroleo-50)}
+
+/* ---------- Botones (manual, apartado 12) ---------- */
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 24px;border-radius:2px;border:1px solid transparent;font-family:var(--f-texto);font-weight:600;font-size:15px;line-height:1;text-decoration:none;cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
+.boton--principal{background:var(--naranja);color:var(--petroleo-profundo)}
+.boton--principal:hover{background:var(--naranja-50);color:var(--petroleo-profundo)}
+.boton--secundario{background:var(--petroleo);color:var(--cascara)}
+.boton--secundario:hover{background:var(--petroleo-profundo);color:var(--cascara)}
+.boton--contorno{background:transparent;color:var(--petroleo);border-color:var(--petroleo)}
+.boton--contorno:hover{background:var(--petroleo);color:var(--cascara)}
+.enlace-flecha{font-weight:600;font-size:15px;color:var(--naranja-profundo);text-decoration:none}
+.enlace-flecha:hover{text-decoration:underline}
+/* Sobre perla, el naranja profundo no llega a 4,5:1 en texto de 15 px (manual, ap. 07): enlaces en petróleo */
+.seccion--perla .enlace-flecha,.portada .enlace-flecha,.seccion--perla a:not(.boton){color:var(--petroleo)}
+.seccion--petroleo .enlace-flecha,.seccion--profundo .enlace-flecha{color:var(--naranja)}
+.acciones{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3);margin-top:var(--s4)}
+
+/* ---------- Cabecera y navegación ---------- */
+.cabecera{background:var(--cascara);border-bottom:1px solid var(--gris-200);position:sticky;top:0;z-index:50}
+.cabecera__fila{display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:var(--s3)}
+.logo{display:block;padding:8px 0}
+.logo img{width:200px;height:auto}
+.nav{display:flex;align-items:center;gap:var(--s4)}
+.nav ul{display:flex;gap:var(--s4);list-style:none;margin:0;padding:0}
+.nav a:not(.boton){color:var(--petroleo);text-decoration:none;font-weight:500;font-size:15px;padding:8px 0;border-bottom:2px solid transparent}
+.nav a:not(.boton):hover{border-bottom-color:var(--petroleo)}
+.nav a[aria-current="page"]{border-bottom-color:var(--naranja)}
+.nav-boton{display:none;background:none;border:1px solid var(--petroleo);border-radius:2px;color:var(--petroleo);min-height:44px;padding:0 16px;font:600 15px var(--f-texto);cursor:pointer}
+@media (max-width:960px){
+  .nav-boton{display:inline-flex;align-items:center}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--cascara);border-bottom:1px solid var(--gris-200);flex-direction:column;align-items:flex-start;padding:var(--s3) var(--margen) var(--s4);gap:var(--s3)}
+  .nav.abierta{display:flex}
+  .nav ul{flex-direction:column;gap:var(--s2)}
+}
+
+/* ---------- Portada (hero) ---------- */
+.portada{background:var(--perla);padding:var(--s12) 0;overflow:hidden}
+.portada__rejilla{display:grid;grid-template-columns:7fr 5fr;gap:var(--medianil);align-items:center}
+.portada .entradilla{margin-top:var(--s3)}
+.portada__grafico{width:100%;height:auto}
+@media (max-width:960px){.portada__rejilla{grid-template-columns:1fr}.portada__grafico{max-width:420px;margin-top:var(--s4)}}
+.portada--interior{padding:var(--s8) 0 var(--s8)}
+.portada--interior h1{max-width:820px}
+
+/* ---------- Bloques y tarjetas (esquinas rectas) ---------- */
+.bloque{background:var(--cascara);padding:var(--s4);border-top:2px solid var(--petroleo)}
+.seccion--perla .bloque{background:var(--cascara)}
+.bloque h3{margin-top:var(--s2)}
+.bloque p:last-child{margin-bottom:0}
+.icono{width:32px;height:32px;color:var(--petroleo)}
+.icono svg{width:32px;height:32px;stroke-width:1.5}
+.seccion--petroleo .icono{color:var(--cascara)}
+
+/* Fases del método */
+.fases{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--medianil);counter-reset:fase;list-style:none;margin:0;padding:0}
+.fase{border-top:1px solid var(--petroleo-50);padding-top:var(--s3);position:relative}
+.fase::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;background:var(--naranja)}
+.fase__num{font-family:var(--f-titular);font-weight:300;font-size:40px;line-height:48px;color:var(--naranja);display:block;margin-bottom:var(--s1)}
+.fase__plazo{display:block;font-size:13px;line-height:20px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--petroleo-25);margin-bottom:var(--s1)}
+.fase h3{margin-bottom:var(--s1)}
+.seccion:not(.seccion--petroleo) .fase{border-top-color:var(--petroleo)}
+.seccion:not(.seccion--petroleo) .fase__plazo{color:var(--gris-600)}
+.seccion:not(.seccion--petroleo) .fase__num{color:var(--petroleo)}
+@media (max-width:960px){.fases{grid-template-columns:1fr 1fr;row-gap:var(--s6)}}
+@media (max-width:560px){.fases{grid-template-columns:1fr}}
+
+/* Detalle de fases (página Método) */
+.fase-detalle{display:grid;grid-template-columns:3fr 9fr;gap:var(--medianil);padding:var(--s6) 0;border-top:1px solid var(--gris-200)}
+.fase-detalle:first-of-type{border-top:0;padding-top:0}
+.fase-detalle .fase__num{color:var(--petroleo)}
+.fase-detalle .fase__plazo{color:var(--gris-600)}
+@media (max-width:760px){.fase-detalle{grid-template-columns:1fr;gap:var(--s2)}}
+
+/* Listas con nodo naranja como viñeta (manual, apartado 09) */
+.lista-nodo{list-style:none;margin:0 0 var(--s2);padding:0}
+.lista-nodo li{position:relative;padding-left:24px;margin-bottom:var(--s1)}
+.lista-nodo li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--naranja)}
+
+/* Cifra o lema destacado en caja perla */
+.destacado{background:var(--perla);padding:var(--s4);border-left:4px solid var(--naranja)}
+.seccion--perla .destacado{background:var(--cascara)}
+.destacado p:last-child{margin:0}
+.lema{font-family:var(--f-titular);font-weight:300;font-size:32px;line-height:40px;color:var(--petroleo);margin:0 0 var(--s3)}
+.seccion--petroleo .lema{color:var(--cascara)}
+@media (max-width:760px){.lema{font-size:26px;line-height:34px}}
+
+/* Tablas */
+.tabla-envoltorio{overflow-x:auto;margin:var(--s3) 0}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:24px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:var(--s2);border-bottom:1px solid var(--gris-200)}
+thead th{font-weight:600;color:var(--petroleo);border-bottom:2px solid var(--petroleo);font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+tbody th{font-weight:600;color:var(--petroleo);width:22%}
+
+/* Caso */
+.caso{display:grid;grid-template-columns:4fr 8fr;gap:var(--medianil);align-items:start}
+@media (max-width:760px){.caso{grid-template-columns:1fr}}
+.aviso-relacion{font-size:14px;line-height:22px;color:var(--gris-600);border-left:1px solid var(--gris-200);padding-left:var(--s2);margin-top:var(--s3)}
+
+/* Llamada final */
+.llamada{display:grid;grid-template-columns:8fr 4fr;gap:var(--medianil);align-items:end}
+.llamada p{color:var(--cascara)}
+@media (max-width:760px){.llamada{grid-template-columns:1fr}}
+
+/* ---------- Formulario (manual, apartado 12) ---------- */
+.formulario{display:grid;gap:var(--s3)}
+.campo label{display:block;font-weight:600;font-size:14px;line-height:20px;color:var(--petroleo);margin-bottom:var(--s1)}
+.campo .opcional{font-weight:400;color:var(--gris-600)}
+.campo input,.campo select,.campo textarea{width:100%;min-height:48px;padding:12px 16px;background:#fff;border:1px solid var(--gris-400);border-radius:2px;font:400 16px/24px var(--f-texto);color:var(--tinta)}
+.campo textarea{min-height:140px;resize:vertical}
+.campo input::placeholder,.campo textarea::placeholder{color:var(--gris-400)}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border:2px solid var(--petroleo);padding:11px 15px}
+.campos-2{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)}
+@media (max-width:560px){.campos-2{grid-template-columns:1fr}}
+.casilla{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:22px}
+.casilla input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--petroleo);flex:none}
+.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.info-datos{font-size:13px;line-height:20px;color:var(--gris-600);border-top:1px solid var(--gris-200);padding-top:var(--s2)}
+.info-datos dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0}
+.info-datos dt{font-weight:600;color:var(--tinta)}
+.info-datos dd{margin:0}
+.mensaje-estado{padding:var(--s2) var(--s3);border-left:4px solid var(--naranja-profundo);background:var(--naranja-10);display:none}
+.mensaje-estado.visible{display:block}
+
+/* ---------- Textos legales ---------- */
+.legal h2{font-size:20px;line-height:28px;margin-top:var(--s6)}
+.legal{max-width:760px}
+
+/* ---------- Pie ---------- */
+.pie{background:var(--petroleo-profundo);color:var(--petroleo-25);padding:var(--s8) 0 var(--s4);font-size:14px;line-height:22px}
+.pie a{color:var(--cascara);text-decoration:none}
+.pie a:hover{color:var(--naranja);text-decoration:underline}
+.pie__rejilla{display:grid;grid-template-columns:5fr 3fr 4fr;gap:var(--medianil)}
+.pie__logo img{width:220px;height:auto}
+.pie__lema{font-family:var(--f-titular);font-size:16px;line-height:24px;color:var(--cascara);margin-top:var(--s3)}
+.pie h2{font-family:var(--f-texto);font-size:12px;line-height:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--naranja);margin-bottom:var(--s2)}
+.pie ul{list-style:none;margin:0;padding:0}
+.pie li{margin-bottom:var(--s1)}
+.pie__legal{border-top:1px solid var(--petroleo-75);margin-top:var(--s6);padding-top:var(--s3);display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);justify-content:space-between;font-size:13px;line-height:20px}
+.pie__legal ul{display:flex;flex-wrap:wrap;gap:var(--s3)}
+@media (max-width:760px){.pie__rejilla{grid-template-columns:1fr}}
+
+/* ---------- Marcas de contenido pendiente (solo versión de trabajo) ----------
+   Para publicar, sustituya los textos marcados y elimine o vacíe esta regla. */
+.pendiente{background:var(--naranja-10);outline:1px dashed var(--naranja-profundo);outline-offset:1px}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.cabecera,.pie,.acciones,.nav-boton{display:none}body{background:#fff}}
+
+/* Bloque transversal (Formación): icono en lugar de número de fase */
+.fase__num--icono{display:flex;align-items:center;height:48px}
+.fase__num--icono .icono,.fase__num--icono .icono svg{width:40px;height:40px}
+
+/* ---------- Esquemas (SVG en línea) y retrato ---------- */
+.diagrama{margin:var(--s6) 0 0;overflow-x:auto}
+.diagrama svg{display:block;width:100%;height:auto;min-width:680px}
+.diagrama figcaption{margin-top:var(--s1)}
+.diagrama--compacto svg{min-width:0;max-width:440px}
+.cabecera-seccion + .diagrama{margin:0 0 var(--s6)}
+.seccion--petroleo .diagrama figcaption{color:var(--petroleo-25)}
+.retrato{display:block;width:100%;max-width:280px;height:auto;aspect-ratio:1/1;object-fit:cover;margin:var(--s3) 0}

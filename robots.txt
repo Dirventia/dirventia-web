@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /contacto.php
+Disallow: /gracias.html
+
+Sitemap: https://dirventia.com/sitemap.xml

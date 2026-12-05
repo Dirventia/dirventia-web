@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto · DIRVENTIA Consultores</title>
+<meta name="description" content="Solicite una primera reunión con DIRVENTIA.">
+<link rel="canonical" href="https://dirventia.com/contacto.html">
+<meta name="theme-color" content="#003B49">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="DIRVENTIA Consultores">
+<meta property="og:title" content="Contacto · DIRVENTIA Consultores">
+<meta property="og:description" content="Solicite una primera reunión con DIRVENTIA.">
+<meta property="og:url" content="https://dirventia.com/contacto.html">
+<meta property="og:image" content="https://dirventia.com/assets/img/og-dirventia.png">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="16x16">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Sora-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/dirventia.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor cabecera__fila">
+    <a class="logo" href="index.html" aria-label="DIRVENTIA Consultores, inicio"><img src="assets/img/dirventia-principal_positivo.svg" width="200" height="32" alt="DIRVENTIA Consultores"></a>
+    <button class="nav-boton" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+    <nav class="nav" id="nav-principal" aria-label="Principal">
+      <ul><li><a href="servicio.html">Servicio</a></li><li><a href="metodo.html">Método</a></li><li><a href="ia-y-datos.html">IA y datos</a></li><li><a href="crm.html">CRM</a></li><li><a href="nosotros.html">Nosotros</a></li></ul>
+      <a class="boton boton--principal" href="contacto.html">Contactar</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<section class="portada portada--interior">
+  <div class="contenedor">
+    <span class="antetitulo">Contacto</span>
+    <h1>Soliciten una primera reunión</h1>
+    <p class="entradilla">Cuéntennos brevemente cómo es su equipo comercial y qué quieren resolver. Les contestaremos para fijar la reunión.</p>
+  </div>
+</section>
+
+<section class="seccion">
+  <div class="contenedor rejilla rejilla--5-7">
+    <div>
+      <h2>Qué ocurre después</h2>
+      <figure class="diagrama diagrama--compacto"><svg viewBox="0 0 400 270" role="img" aria-label="Tres pasos: primera toma de contacto, cuestionario y entrevista en dos semanas, y diagnóstico, plan y presupuesto dos semanas después" xmlns="http://www.w3.org/2000/svg"><polyline points="24,30 24,250" fill="none" stroke="#003B49" stroke-width="2"/><rect x="8" y="14" width="32" height="32" fill="#003B49"/><text x="24" y="30.0" font-family="Sora, Arial, sans-serif" font-size="15" font-weight="600" fill="#F4F3EF" text-anchor="middle" dominant-baseline="middle">1</text><text x="60" y="21.0" font-family="Sora, Arial, sans-serif" font-size="16" font-weight="600" fill="#003B49" text-anchor="start" dominant-baseline="middle">Primera toma de contacto</text><text x="60" y="44.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#5C5853" text-anchor="start" dominant-baseline="middle">Les proponemos fecha</text><rect x="8" y="124" width="32" height="32" fill="#003B49"/><text x="24" y="140.0" font-family="Sora, Arial, sans-serif" font-size="15" font-weight="600" fill="#F4F3EF" text-anchor="middle" dominant-baseline="middle">2</text><text x="60" y="131.0" font-family="Sora, Arial, sans-serif" font-size="16" font-weight="600" fill="#003B49" text-anchor="start" dominant-baseline="middle">Cuestionario y entrevista</text><text x="60" y="154.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#5C5853" text-anchor="start" dominant-baseline="middle">En un plazo de dos semanas</text><rect x="8" y="234" width="32" height="32" fill="#FF7F41"/><text x="24" y="250.0" font-family="Sora, Arial, sans-serif" font-size="15" font-weight="600" fill="#001E24" text-anchor="middle" dominant-baseline="middle">3</text><text x="60" y="241.0" font-family="Sora, Arial, sans-serif" font-size="16" font-weight="600" fill="#003B49" text-anchor="start" dominant-baseline="middle">Diagnóstico, plan y presupuesto</text><text x="60" y="264.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#5C5853" text-anchor="start" dominant-baseline="middle">Dos semanas más</text></svg></figure>
+      <hr class="separador">
+      <p class="nota">También pueden escribirnos a <a href="mailto:contacto@dirventia.com">contacto@dirventia.com</a>.</p>
+    </div>
+    <div>
+      <div class="mensaje-estado" id="estado" role="alert"></div>
+      <form class="formulario" action="contacto.php" method="post" novalidate>
+        <div class="campos-2">
+          <div class="campo"><label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" type="text" autocomplete="name" required maxlength="120"></div>
+          <div class="campo"><label for="empresa">Empresa</label><input id="empresa" name="empresa" type="text" autocomplete="organization" required maxlength="120"></div>
+        </div>
+        <div class="campos-2">
+          <div class="campo"><label for="correo">Correo de empresa</label><input id="correo" name="correo" type="email" autocomplete="email" placeholder="nombre@empresa.com" required maxlength="160"></div>
+          <div class="campo"><label for="telefono">Teléfono <span class="opcional">(opcional)</span></label><input id="telefono" name="telefono" type="tel" autocomplete="tel" maxlength="30"></div>
+        </div>
+        <div class="campo"><label for="equipo">Tamaño del equipo comercial</label>
+          <select id="equipo" name="equipo" required>
+            <option value="">Seleccione una opción</option>
+            <option>1 a 5 personas</option><option>6 a 15 personas</option><option>16 a 40 personas</option><option>Más de 40 personas</option>
+          </select></div>
+        <div class="campo"><label for="mensaje">Qué quieren resolver</label><textarea id="mensaje" name="mensaje" required maxlength="3000"></textarea></div>
+        <div class="trampa" aria-hidden="true"><label for="web">No rellenar</label><input id="web" name="web" type="text" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="t" id="t" value="">
+        <label class="casilla"><input type="checkbox" name="privacidad" value="si" required><span>He leído la <a href="privacidad.html">política de privacidad</a> y acepto el tratamiento de mis datos para atender esta solicitud.</span></label>
+        <div><button class="boton boton--principal" type="submit">Enviar solicitud</button></div>
+        <div class="info-datos">
+          <p><strong>Información básica sobre protección de datos</strong></p>
+          <dl>
+            <dt>Responsable</dt><dd>Dirventia, S.L.</dd>
+            <dt>Finalidad</dt><dd>Atender su solicitud y contactar con usted.</dd>
+            <dt>Legitimación</dt><dd>Su consentimiento.</dd>
+            <dt>Destinatarios</dt><dd>No se ceden datos a terceros, salvo obligación legal. El proveedor de alojamiento actúa como encargado.</dd>
+            <dt>Derechos</dt><dd>Acceso, rectificación, supresión y otros, como se explica en la <a href="privacidad.html">política de privacidad</a>.</dd>
+          </dl>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie__rejilla">
+      <div>
+        <a class="pie__logo" href="index.html"><img src="assets/img/dirventia-principal_negativo.svg" width="220" height="35" alt="DIRVENTIA Consultores"></a>
+        <p class="pie__lema">Dirección comercial con criterio.<br>Inteligencia artificial con propósito.</p>
+      </div>
+      <div>
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="servicio.html">Servicio</a></li>
+          <li><a href="metodo.html">Método</a></li>
+          <li><a href="ia-y-datos.html">IA y datos</a></li>
+          <li><a href="crm.html">Dirventia CRM</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="mailto:contacto@dirventia.com">contacto@dirventia.com</a></li>
+          <li><a href="https://www.linkedin.com/in/joseluisvadillo/" rel="noopener">LinkedIn · José Luis Vadillo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__legal">
+      <span>© 2026 DIRVENTIA Consultores</span>
+      <ul>
+        <li><a href="aviso-legal.html">Aviso legal</a></li>
+        <li><a href="privacidad.html">Privacidad</a></li>
+        <li><a href="cookies.html">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/dirventia.js" defer></script>
+</body>
+</html>
