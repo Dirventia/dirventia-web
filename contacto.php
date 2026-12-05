@@ -1,13 +1,14 @@
 <?php
 /**
  * DIRVENTIA · Envío del formulario de contacto.
- * Requisitos en Hostinger: PHP 8.x y un buzón creado en el dominio (REMITENTE).
  * Envía un aviso a DESTINO. No envía respuesta automática al usuario.
+ * El remitente lo pone el servidor de Hostinger (noreply@srvXXXX.main-hosting.eu):
+ * si el mensaje dijera venir de @dirventia.com sin firma DKIM, fallaría DMARC y
+ * llegaría como spam. «Responder» va al correo del cliente (Reply-To).
  */
 
 // ---------- Configuración ----------
 const DESTINO   = 'contacto@dirventia.com';   // Dónde llegan las solicitudes
-const REMITENTE = 'contacto@dirventia.com';   // Buzón del dominio alojado en Hostinger (evita que llegue como spam)
 const ASUNTO    = 'Nueva solicitud desde dirventia.com';
 const MIN_SEGUNDOS = 4;                        // Tiempo mínimo para rellenar (antispam)
 
@@ -63,14 +64,12 @@ $cuerpo = "Nueva solicitud de primera reunión\n"
         . "Consentimiento de privacidad: sí · " . date('d/m/Y H:i') . "\n";
 
 $cabeceras = [
-    'From' => 'Web DIRVENTIA <' . REMITENTE . '>',
     'Reply-To' => $correo,
     'Content-Type' => 'text/plain; charset=UTF-8',
-    'X-Mailer' => 'PHP',
 ];
 $asunto = '=?UTF-8?B?' . base64_encode(ASUNTO . ' · ' . $empresa) . '?=';
 
-if (mail(DESTINO, $asunto, $cuerpo, $cabeceras, '-f' . REMITENTE)) {
+if (mail(DESTINO, $asunto, $cuerpo, $cabeceras)) {
     header('Location: gracias.html', true, 303);
 } else {
     volver('envio');
