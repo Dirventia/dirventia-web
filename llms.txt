@@ -1,0 +1,27 @@
+# DIRVENTIA Consultores
+
+> Consultora de dirección comercial para pymes: dirección comercial externa, automatización con IA y CRM a medida, con un solo interlocutor.
+
+DIRVENTIA Consultores es el nombre comercial de Dirventia Consultores, S.L., con sede en El Papiol (Barcelona, España). Trabaja con pymes en tres líneas, con un mismo interlocutor: dirección comercial externa, automatización del proceso comercial con IA y, si la empresa lo necesita, Dirventia CRM. Incluye formación y documentación adaptadas a cada cliente. No trabaja con paquetes cerrados: cada servicio se presupuesta tras un diagnóstico.
+
+Contacto: contacto@dirventia.com. Primera reunión: https://dirventia.com/contacto.html
+
+## Servicio
+
+- [Servicio](https://dirventia.com/servicio.html): Dirección comercial externa, automatización con IA y CRM para pymes: qué incluye, quién decide, dedicación y cómo se presupuesta.
+- [Método](https://dirventia.com/metodo.html): Primer contacto, diagnóstico y plan en un mes, implantación por ciclos, mantenimiento y formación continuada. Medimos, no prometemos.
+- [IA y datos](https://dirventia.com/ia-y-datos.html): Agentes de IA en un equipo de su empresa o en un servidor privado en la UE, con datos sensibles en una capa separada y contratos de IA a su nombre.
+- [Dirventia CRM](https://dirventia.com/crm.html): Dirventia CRM: un CRM basado en Odoo, adaptado a su proceso comercial, conectado con los agentes de IA y alojado en la Unión Europea.
+
+## Empresa
+
+- [Nosotros](https://dirventia.com/nosotros.html): DIRVENTIA, consultora de dirección de ventas y organización comercial con IA. Quiénes somos y cómo trabajamos.
+- [Contacto](https://dirventia.com/contacto.html): Solicite una primera reunión con DIRVENTIA.
+- [LinkedIn · DIRVENTIA Consultores](https://www.linkedin.com/company/dirventia/): página de empresa.
+- [LinkedIn · José Luis Vadillo Ruiz](https://www.linkedin.com/in/joseluisvadillo/): fundador y consultor principal.
+
+## Optional
+
+- [Aviso legal](https://dirventia.com/aviso-legal.html): Aviso legal de DIRVENTIA Consultores.
+- [Política de privacidad](https://dirventia.com/privacidad.html): Política de privacidad de DIRVENTIA Consultores.
+- [Política de cookies](https://dirventia.com/cookies.html): Política de cookies de DIRVENTIA Consultores.

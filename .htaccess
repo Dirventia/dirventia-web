@@ -37,6 +37,14 @@ ErrorDocument 404 /404.html
   <FilesMatch "\.html$">
     Header set Cache-Control "public, max-age=3600"
   </FilesMatch>
+  # Resumen del sitio para agentes de IA (RFC 8288)
+  <FilesMatch "\.html$">
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  </FilesMatch>
+  <Files "llms.txt">
+    Header set Content-Type "text/plain; charset=utf-8"
+    Header set Cache-Control "public, max-age=3600"
+  </Files>
 </IfModule>
 
 <IfModule mod_deflate.c>
